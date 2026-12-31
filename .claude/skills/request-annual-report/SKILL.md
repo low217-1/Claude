@@ -50,3 +50,4 @@ Yours faithfully,
 
 - Plain text body, no Markdown.
 - Do not save personal details (IC, CDS numbers, address) in this file or in the repository.
+- A plain email is enough: do not ask the user to sign or attach the request form.
