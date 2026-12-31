@@ -10,7 +10,13 @@ description: Draft a Gmail email asking a company or its share registrar for a p
 1. Read the request form or AGM notice. Take from it: company name, registrar email, contact persons, documents offered, fields required, and any deadline or other submission method (online portal, signed form).
 2. Search Gmail sent mail for earlier requests (`subject:(request printed annual report)`). Follow the format of the latest one and reuse the sender's name and mailing address from it.
 3. Request only the documents the user named. Default: Annual Report only. Mention other documents on offer.
-4. Fill only details that are confirmed. CDS account numbers differ by broker, so never carry one over from another counter unless the user confirms it holds these shares. Leave unknowns as `[FILL IN]`.
+4. Look up every form field before asking the user. Use only the user's own records, and never take a relative's or co-applicant's details.
+   - CDS account for this counter: dividend payment notices (`notification@m2e-enoc.com.my`, last four digits, also in Outlook) or Bursa CDS statements (`estatement.bursamalaysia.com`; unlocked copies in Gmail sent mail).
+   - Shares held: the counter's balance on the latest CDS statement.
+   - Mailing address: the CDS statement.
+   - Mobile: recent booking or telco emails addressed to the user.
+   - I.C. number: only if the form requires it. Look in forms or KYC documents the user has emailed.
+   Leave `[FILL IN]` only for what these searches do not find.
 5. Create a Gmail draft. Do not send it.
 6. Tell the user what is left to fill in, and whether the form also offers an online or signed submission.
 
